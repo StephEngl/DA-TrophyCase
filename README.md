@@ -81,18 +81,6 @@ Authorization: Token <your_token>
 
 ---
 
-## 🧪 Postman-Testroute
-
-1. POST /auth/register/ – registrieren  
-2. POST /auth/login/ – Token holen  
-3. POST /api/achievements/ – Trophäe anlegen  
-4. GET /api/achievements/ – anzeigen  
-5. POST /auth/logout/ – Token löschen
-
-> Eine vollständige Postman Collection findest du im `/postman/`-Ordner. *(optional)*
-
----
-
 ## 🗂️ Projektstruktur
 
 ```
