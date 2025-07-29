@@ -1,6 +1,14 @@
-from rest_framework import viewsets, permissions
+from rest_framework import viewsets, permissions, status
+from rest_framework.views import APIView
+from rest_framework.response import Response
+
 from achievements_app.models import Achievement
 from .serializers import AchievementSerializer
+
+
+class TestApiView(APIView):
+    def get(self, request):
+        return Response({'message': 'running...'}, status=status.HTTP_200_OK)
 
 class AchievementViewSet(viewsets.ModelViewSet):
     serializer_class = AchievementSerializer
